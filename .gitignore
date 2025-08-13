@@ -1,0 +1,33 @@
+# Ignore dataset and video files
+videos/
+*.avi
+*.mp4
+
+# Ignore trained model files (common formats)
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Ignore saved model folder if large
+saved_model/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment & virtualenv
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
